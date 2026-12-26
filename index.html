@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Law clock</title>
+<meta name="claude:search" content="A clock that shows the current time alongside a law or rule whose citation contains that time, with the matching numbers in bold. Styled like an e-reader literary clock: a charcoal card with warm grey serif type and the time picked out in off-white, the time at the top, the citation, its title and a link to the official text. Includes a time picker to preview any minute.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,700;0,7..72,800;1,7..72,400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <article class="card" aria-live="polite">
+    <p id="time" class="time">Loading&hellip;</p>
+    <div class="body">
+      <h1 id="cite" class="cite"></h1>
+      <p id="title" class="title"></p>
+      <p id="summary" class="summary"></p>
+    </div>
+    <footer class="attr">
+      <span id="act"></span>
+      <a id="src" href="#" target="_blank" rel="noopener">Read the full text</a>
+    </footer>
+  </article>
+
+  <nav id="tools" class="tools" aria-label="Preview controls" hidden>
+    <label for="pick">Preview a time</label>
+    <input id="pick" type="time" step="60">
+    <button id="now" type="button">Now</button>
+    <button id="another" type="button" hidden>Show another</button>
+    <span id="pool"></span>
+  </nav>
+</main>
+<script src="clock.js"></script>
+</body>
+</html>
